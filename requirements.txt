@@ -1,0 +1,8 @@
+streamlit
+pymongo
+bcrypt
+langchain
+langchain-community
+google-generativeai
+deep-translator
+faiss-cpu
